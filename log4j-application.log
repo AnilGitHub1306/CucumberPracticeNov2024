@@ -1,0 +1,1003 @@
+12-01-2024 13:11:34 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:11:41 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:11:41 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:11:41 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:11:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:11:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:11:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:11:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:11:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:11:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:11:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:11:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 13:11:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 13:11:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:11:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:11:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:11:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:11:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:11:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:11:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:11:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:11:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:11:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:11:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:11:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:11:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:11:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 163 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 13:11:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 13:11:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 168 - Errror massage matched
+12-01-2024 13:11:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:11:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:11:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:12:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:12:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:12:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:12:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:12:06 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:12:06 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:12:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:12:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:12:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:12:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:12:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 156 - Number of product on home page is captured
+12-01-2024 13:12:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 13:12:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 13:12:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:12:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:12:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:12:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:12:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:54:40 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:54:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:54:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:54:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:54:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:54:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:54:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:54:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:54:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:54:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:54:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:54:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 13:54:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 13:54:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:54:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:54:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:54:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:54:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:54:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:55:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:55:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:55:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:55:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:55:06 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:55:06 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:55:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:55:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 163 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 13:55:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 13:55:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 168 - Errror massage matched
+12-01-2024 13:55:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:55:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:55:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:55:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:55:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:55:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:55:17 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:55:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:55:19 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:55:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:55:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:55:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:55:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:55:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 156 - Number of product on home page is captured
+12-01-2024 13:55:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 13:55:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 13:55:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:55:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:55:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:55:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:55:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:59:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:59:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:59:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:59:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:59:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:59:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:59:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:59:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:59:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:59:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:59:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:59:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 13:59:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 13:59:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 13:59:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 13:59:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 13:59:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:59:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:59:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 13:59:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 13:59:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 13:59:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 13:59:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 13:59:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 13:59:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 13:59:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 13:59:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 163 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 13:59:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 13:59:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 168 - Errror massage matched
+12-01-2024 13:59:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 13:59:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 13:59:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:00:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:00:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:00:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:00:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:00:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:00:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:00:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:00:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:00:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:00:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:00:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 156 - Number of product on home page is captured
+12-01-2024 14:00:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 14:00:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 14:00:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:00:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:00:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:00:19 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:00:19 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:02:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:02:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:02:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:02:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:02:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:02:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:02:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:02:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:02:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:02:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:02:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:03:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 14:03:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 14:03:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:03:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:03:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:03:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:03:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:03:03 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:03:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:03:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:03:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:03:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:03:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:03:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:03:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:03:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 163 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 14:03:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 14:03:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 168 - Errror massage matched
+12-01-2024 14:03:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:03:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:03:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:03:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:03:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:03:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:03:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:03:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:03:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:03:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:03:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:03:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:03:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:03:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 156 - Number of product on home page is captured
+12-01-2024 14:03:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 14:03:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 14:03:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:03:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:03:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:03:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:03:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:39:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:39:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:39:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:39:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:39:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:39:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:39:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:39:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:39:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:39:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:39:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:39:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 14:39:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 14:39:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:39:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:39:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:40:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:40:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:40:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:40:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:40:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:40:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:40:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:40:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:40:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:40:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:40:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 163 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 14:40:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 14:40:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 168 - Errror massage matched
+12-01-2024 14:40:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:40:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:40:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:40:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:40:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:40:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:40:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 93 - Url open
+12-01-2024 14:40:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 100 - Enter username
+12-01-2024 14:40:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Enter password
+12-01-2024 14:40:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Click login button
+12-01-2024 14:40:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:40:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:40:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:40:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 156 - Number of product on home page is captured
+12-01-2024 14:40:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Click on menu button
+12-01-2024 14:40:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 142 - Click on logout button
+12-01-2024 14:40:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 121 - actual Page Title: Swag Labs
+12-01-2024 14:40:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - expected Page Title:Swag Labs
+12-01-2024 14:40:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 126 - Page title matched
+12-01-2024 14:40:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 148 - Browser tabs are closed
+12-01-2024 14:40:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser is closed------------------------------------------------------------------
+12-01-2024 14:58:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:58:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:58:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:58:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:58:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 14:58:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 14:58:30 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 14:58:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 14:58:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 14:58:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 14:58:31 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 14:58:32 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 14:58:33 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the login functionality with the valid credentials
+12-01-2024 14:58:35 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 14:58:35 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:58:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:58:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:58:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:58:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 14:58:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 14:58:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 14:58:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 14:58:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 160 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 14:58:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 161 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 14:58:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 165 - Errror massage matched
+12-01-2024 14:58:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the user should not be login with lockout usename and valid password
+12-01-2024 14:58:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 14:58:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 14:58:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 14:58:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 14:58:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 14:59:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 14:59:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 14:59:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 153 - Number of product on home page is captured
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 14:59:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the number of product present on the home page
+12-01-2024 14:59:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:02:41 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:02:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:02:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:02:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:02:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:02:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:02:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:02:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:02:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the login functionality with the valid credentials
+12-01-2024 15:02:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:02:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:03:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:03:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:03:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:03:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:03:03 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:03:03 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:03:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:03:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 160 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:03:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 161 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:03:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 165 - Errror massage matched
+12-01-2024 15:03:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the user should not be login with lockout usename and valid password
+12-01-2024 15:03:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:03:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:04:35 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:04:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:04:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:04:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:04:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:04:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:04:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:04:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:04:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:04:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:04:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:04:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:04:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:04:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:04:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:04:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:04:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:04:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:04:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 165 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:04:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 169 - Errror massage matched
+12-01-2024 15:05:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:05:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:05:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:05:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:05:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:05:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:05:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:05:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:05:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:05:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:05:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:05:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:05:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 157 - Number of product on home page is captured
+12-01-2024 15:05:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:05:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:05:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:05:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:05:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:05:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:06:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:06:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:06:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:06:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:06:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:06:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:06:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:06:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:06:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:06:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:06:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:06:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:06:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:06:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:06:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:06:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:07:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:07:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:07:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:07:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:07:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:07:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:07:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:07:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:07:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:07:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:07:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 165 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:07:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 169 - Errror massage matched
+12-01-2024 15:07:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:07:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:07:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:07:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:07:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:07:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:07:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:07:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:07:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:07:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:07:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:07:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:07:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 157 - Number of product on home page is captured
+12-01-2024 15:07:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:07:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:07:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:07:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:07:24 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:07:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:13:37 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:13:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:13:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:13:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:13:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:13:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:13:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:13:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:13:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:13:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:13:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:13:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:13:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:13:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:13:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:13:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:13:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:13:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 164 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:13:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 165 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:13:59 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 169 - Errror massage matched
+12-01-2024 15:14:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:14:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:14:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:14:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:14:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:14:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:14:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:14:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 157 - Number of product on home page is captured
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:14:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:14:13 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 149 - Browser is closed
+12-01-2024 15:16:37 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:16:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:16:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:16:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:16:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:16:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:16:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:16:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:16:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:16:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:16:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:16:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:16:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:16:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:16:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:16:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:16:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 154 - Screenshot taken for: Verify that the login functionality with the valid credentials
+12-01-2024 15:16:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 157 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:16:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:16:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:16:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:16:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 173 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 174 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 178 - Errror massage matched
+12-01-2024 15:16:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 154 - Screenshot taken for: Verify that the user should not be login with lockout usename and valid password
+12-01-2024 15:17:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 157 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:17:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:17:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:17:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:17:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:17:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:17:08 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:17:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 166 - Number of product on home page is captured
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:17:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 154 - Screenshot taken for: Verify that the number of product present on the home page
+12-01-2024 15:17:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 157 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:18:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:18:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:18:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:18:55 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:18:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:18:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:18:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:18:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 150 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:19:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:19:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:19:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:19:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:19:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:19:09 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 166 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 167 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 171 - Errror massage matched
+12-01-2024 15:19:10 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 150 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:19:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:19:12 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:19:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:19:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:19:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:19:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:19:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:19:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 159 - Number of product on home page is captured
+12-01-2024 15:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 150 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:19:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:22:28 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:22:36 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:22:36 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:22:36 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:22:37 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:22:37 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:22:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:22:39 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:22:39 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:22:39 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:22:39 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:22:39 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:22:40 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:22:40 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:22:40 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:22:40 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:22:40 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 150 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:22:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:22:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:22:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:22:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:22:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:22:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 166 - Actual Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 167 - Expected Error Massage: Epic sadface: Sorry, this user has been locked out.
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 171 - Errror massage matched
+12-01-2024 15:22:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 150 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:22:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:22:53 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:23:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:23:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:23:00 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:23:01 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:23:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:23:02 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:23:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:23:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:23:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:23:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:23:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 159 - Number of product on home page is captured
+12-01-2024 15:23:04 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:23:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:23:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:23:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:23:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:23:05 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 150 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:23:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:27:07 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:27:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:27:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:27:14 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:27:15 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:27:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:27:16 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:27:17 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:27:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:27:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 151 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:30:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:30:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:30:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:30:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:30:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 94 - Url open
+12-01-2024 15:30:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - Enter username
+12-01-2024 15:30:20 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - Enter password
+12-01-2024 15:30:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 113 - Click login button
+12-01-2024 15:30:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:30:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs
+12-01-2024 15:30:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 127 - Page title matched
+12-01-2024 15:30:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 137 - Click on menu button
+12-01-2024 15:30:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 143 - Click on logout button
+12-01-2024 15:30:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - actual Page Title: Swag Labs
+12-01-2024 15:30:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - expected Page Title:Swag Labs1
+12-01-2024 15:30:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the login functionality with the valid credentials
+12-01-2024 15:30:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:34:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:34:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:34:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:34:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:34:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 95 - Url open
+12-01-2024 15:34:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 102 - Enter username
+12-01-2024 15:34:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - Enter password
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 114 - Click login button
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - actual Page Title: Swag Labs
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 124 - expected Page Title:Swag Labs
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Page title matched
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 138 - Click on menu button
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 144 - Click on logout button
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - actual Page Title: Swag Labs
+12-01-2024 15:34:56 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 124 - expected Page Title:Swag Labs1
+12-01-2024 15:34:57 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 77 - Screenshot taken for: Verify that the login functionality with the valid credentials
+12-01-2024 15:34:58 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 81 - Browser tabs are closed------------------------------------------------------------
+12-01-2024 15:35:39 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:35:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:35:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:35:47 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:35:49 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 95 - Url open
+12-01-2024 15:35:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 102 - Enter username
+12-01-2024 15:35:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - Enter password
+12-01-2024 15:35:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 114 - Click login button
+12-01-2024 15:35:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - actual Page Title: Swag Labs
+12-01-2024 15:35:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 124 - expected Page Title:Swag Labs
+12-01-2024 15:35:51 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Page title matched
+12-01-2024 15:35:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 138 - Click on menu button
+12-01-2024 15:35:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 144 - Click on logout button
+12-01-2024 15:35:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - actual Page Title: Swag Labs
+12-01-2024 15:35:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 124 - expected Page Title:Swag Labs
+12-01-2024 15:35:52 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Page title matched
+12-01-2024 15:35:54 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 152 - Browser tabs are closed
+12-01-2024 15:36:37 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 47 - Firefox browser setup
+12-01-2024 15:36:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 49 - Firefox browser open
+12-01-2024 15:36:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Window maximised
+12-01-2024 15:36:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 66 - Implicit wait applied
+12-01-2024 15:36:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 95 - Url open
+12-01-2024 15:36:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 102 - Enter username
+12-01-2024 15:36:46 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - Enter password
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 114 - Click login button
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - actual Page Title: Swag Labs
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 124 - expected Page Title:Swag Labs
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Page title matched
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 138 - Click on menu button
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 144 - Click on logout button
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 123 - actual Page Title: Swag Labs
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 124 - expected Page Title:Swag Labs
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Page title matched
+12-01-2024 15:36:48 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 152 - Browser tabs are closed
+12-01-2024 15:36:50 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 81 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:18:32 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 32 - Chrome browser setup
+02-02-2025 22:18:36 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 34 - Chrome browser open
+02-02-2025 22:18:36 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 56 - Window maximised
+02-02-2025 22:18:36 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 58 - Implicit wait applied
+02-02-2025 22:18:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 73 - Url open
+02-02-2025 22:18:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 80 - Enter username
+02-02-2025 22:18:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 86 - Enter password
+02-02-2025 22:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 92 - Click login button
+02-02-2025 22:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - actual Page Title: Swag Labs
+02-02-2025 22:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 102 - expected Page Title:Swag Labs
+02-02-2025 22:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Page title matched
+02-02-2025 22:19:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 116 - Click on menu button
+02-02-2025 22:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - Click on logout button
+02-02-2025 22:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 101 - actual Page Title: Swag Labs
+02-02-2025 22:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 102 - expected Page Title:Swag Labs
+02-02-2025 22:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 106 - Page title matched
+02-02-2025 22:19:26 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 130 - Browser tabs are closed
+02-02-2025 22:19:27 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:29:58 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:29:58 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:29:58 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:33:13 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:33:14 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-02-2025 22:33:14 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:55:35 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:55:35 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:55:35 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:57:35 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:57:35 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:57:36 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:58:43 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:58:43 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 19:58:43 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 20:12:08 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+02-03-2025 20:14:23 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 11:22:11 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 11:22:17 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 11:22:17 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 11:22:17 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 11:22:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 11:22:18 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 11:22:19 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 11:22:21 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 11:22:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 11:22:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 11:22:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 11:22:22 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 11:22:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 11:22:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 11:22:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 11:22:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 11:22:23 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 11:22:24 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 11:22:25 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 11:22:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 11:22:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 11:22:27 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 11:22:29 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 11:22:30 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 11:22:30 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 11:22:33 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 11:22:33 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 11:22:33 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 11:22:33 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 11:22:33 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 11:22:34 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 11:22:34 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 11:22:34 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 11:22:34 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 11:22:34 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 11:22:35 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 11:22:35 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 11:22:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 11:22:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 11:22:38 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 11:22:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 11:22:42 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 11:22:43 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 11:22:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 11:22:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 11:22:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 11:22:44 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 11:22:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 11:22:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 11:22:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 11:22:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 11:22:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 11:22:45 LoginStepDefination.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 11:22:46 CloseStep.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:02:50 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:02:54 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:02:54 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:02:54 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:02:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:02:56 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:02:56 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:02:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:02:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:02:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:02:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:02:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:03:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:03:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:03:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:03:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:03:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:01 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:03:01 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:26 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:05:28 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:05:28 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:05:28 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:05:30 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:05:30 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:05:30 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:05:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:05:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:05:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:05:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:05:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:05:34 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:05:34 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:05:34 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:05:34 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:05:34 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:35 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:05:52 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:05:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:05:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:05:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:05:56 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:05:57 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:05:57 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:06:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:06:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:06:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:06:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:06:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:06:01 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:06:01 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:06:01 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:06:01 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:06:01 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:06:01 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:01 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:01 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:01 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:02 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:02 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:02 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:02 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:02 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:30 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:06:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:06:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:06:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:06:34 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:06:35 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:06:35 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:06:38 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:06:38 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:06:38 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:06:38 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:06:38 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:06:39 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:06:39 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:06:39 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:06:39 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:06:39 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:06:40 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 29 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:12:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:12:07 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:12:07 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:12:07 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:12:09 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:12:09 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:12:10 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:12:15 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:12:15 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:12:15 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:12:15 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:12:15 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:12:16 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:12:16 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:12:16 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:12:16 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:12:16 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:12:17 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 28 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:12:18 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:12:20 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:12:20 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:12:20 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:12:21 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:12:21 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:12:22 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:12:24 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:12:24 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:12:24 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:12:24 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:12:25 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:12:25 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:12:25 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:12:25 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:12:25 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:12:25 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:12:26 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 28 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:12:26 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:12:28 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:12:29 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:12:29 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:12:29 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 12:12:30 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 12:12:30 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 12:12:33 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 12:12:34 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 28 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 12:15:51 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 12:15:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 12:15:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 12:15:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 12:16:19 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 13:32:48 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 13:32:52 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 13:32:52 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 13:32:52 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 13:32:53 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 13:32:54 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 13:32:54 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 13:32:58 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 13:32:58 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 13:32:58 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 13:32:58 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 13:32:58 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 13:32:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 13:32:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 13:32:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 13:32:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 13:32:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 13:32:59 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 28 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 13:33:51 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 13:33:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 13:33:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 13:33:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 13:33:56 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 13:33:57 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 13:33:57 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 13:34:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 13:34:00 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 28 - Browser tabs are closed------------------------------------------------------------
+03-18-2025 13:35:55 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 38 - Chrome browser setup
+03-18-2025 13:35:58 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 40 - Chrome browser open
+03-18-2025 13:35:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 62 - Window maximised
+03-18-2025 13:35:59 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 64 - Implicit wait applied
+03-18-2025 13:36:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 79 - Url open
+03-18-2025 13:36:00 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 86 - Enter username
+03-18-2025 13:36:01 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 92 - Enter password
+03-18-2025 13:36:03 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 98 - Click login button
+03-18-2025 13:36:03 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 13:36:03 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 13:36:03 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 13:36:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 122 - Click on menu button
+03-18-2025 13:36:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 128 - Click on logout button
+03-18-2025 13:36:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 107 - actual Page Title: Swag Labs
+03-18-2025 13:36:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 108 - expected Page Title:Swag Labs
+03-18-2025 13:36:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 112 - Page title matched
+03-18-2025 13:36:04 LoginStepDefinationTest.java INFO  [main] CucumberPracticeNov2024 136 - Browser tabs are closed
+03-18-2025 13:36:05 CloseStepTest.java INFO  [main] CucumberPracticeNov2024 28 - Browser tabs are closed------------------------------------------------------------

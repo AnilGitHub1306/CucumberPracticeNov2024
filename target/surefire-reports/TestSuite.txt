@@ -1,0 +1,139 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 30, Failures: 27, Errors: 0, Skipped: 0, Time elapsed: 35.69 s <<< FAILURE! -- in TestSuite
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](2) -- Time elapsed: 0.101 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](3) -- Time elapsed: 0.070 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](4) -- Time elapsed: 0.095 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with valide usename and invalid password", "Login"](5) -- Time elapsed: 0.090 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with invalide usename and valid password", "Login"](6) -- Time elapsed: 0.068 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with invalide usename and invalid password", "Login"](7) -- Time elapsed: 0.056 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with lockout usename and valid password", "Login"](8) -- Time elapsed: 0.082 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with empty usename and empty password", "Login"](9) -- Time elapsed: 0.119 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the number of product present on the home page", "Product"](10) -- Time elapsed: 0.062 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Product.feature:6)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](2) -- Time elapsed: 0.031 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](3) -- Time elapsed: 0.059 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](4) -- Time elapsed: 0.031 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with valide usename and invalid password", "Login"](5) -- Time elapsed: 0.032 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with invalide usename and valid password", "Login"](6) -- Time elapsed: 0.032 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with invalide usename and invalid password", "Login"](7) -- Time elapsed: 0.039 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with lockout usename and valid password", "Login"](8) -- Time elapsed: 0.038 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with empty usename and empty password", "Login"](9) -- Time elapsed: 0.015 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the number of product present on the home page", "Product"](10) -- Time elapsed: 0.040 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Product.feature:6)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](2) -- Time elapsed: 0.032 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](3) -- Time elapsed: 0.039 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the successful login with the different valid credentials", "Login"](4) -- Time elapsed: 0.048 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with valide usename and invalid password", "Login"](5) -- Time elapsed: 0.029 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with invalide usename and valid password", "Login"](6) -- Time elapsed: 0.047 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with invalide usename and invalid password", "Login"](7) -- Time elapsed: 0.035 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with lockout usename and valid password", "Login"](8) -- Time elapsed: 0.029 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the user should not be login with empty usename and empty password", "Login"](9) -- Time elapsed: 0.015 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Login.feature:5)
+
+testRunner.RunnerTest.runScenario["Verify that the number of product present on the home page", "Product"](10) -- Time elapsed: 0.037 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefination.LoginStepDefinationTest.driver" is null
+	at stepDefination.LoginStepDefinationTest.user_navigate_to_the_url(LoginStepDefinationTest.java:78)
+	at ✽.user navigate to the url "https://www.saucedemo.com/v1/"(file:///C:/Users/Anil/eclipse_PacticeWorkplace/CucumberPracticeNov2024/./Features/Product.feature:6)
+
